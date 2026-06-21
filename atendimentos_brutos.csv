@@ -1,0 +1,272 @@
+chamado_id,data_solicitacao,data_atendimento,hora_atendimento,cliente,canal_contato,bairro_atendimento,servico,duracao_estimada_min,deslocamento_min,preco,forma_pagamento,status_atendimento,reagendado,avaliacao_cliente,dias_espera_sla
+1000,2025-01-05,2025-01-06,14:30,Cliente_086,WhatsApp,Parnamirim,Laminação de Sobrancelha,45,25,61.61,Pix,Concluído,Não,5.0,1
+1001,2025-01-06,2025-01-07,15:00,Cliente_061,WhatsApp,Tamarineira,Design com Henna,40,25,39.12,Cartão Crédito,Concluído,Não,5.0,1
+1002,2025-01-07,2025-01-09,18:00,Cliente_116,Instagram DM,Espinheiro,Design com Henna,40,25,45.09,Cartão Crédito,Concluído,Não,5.0,2
+1003,2025-01-06,2025-01-09,17:45,Cliente_032,WhatsApp,Espinheiro,Laminação de Sobrancelha,45,30,81.74,Pix,Concluído,Não,5.0,3
+1004,2025-01-03,2025-01-10,10:30,Cliente_047,WhatsApp,Espinheiro,Laminação de Sobrancelha,45,50,74.4,Cartão Crédito,Concluído,Não,3.0,7
+1005,2025-01-06,2025-01-10,09:45,Cliente_033,WhatsApp,Espinheiro,Design com Henna,40,45,36.0,Dinheiro,Concluído,Não,4.0,4
+1006,2025-01-06,2025-01-13,11:00,Cliente_114,Ligação,Boa Vista,Laminação de Sobrancelha,45,30,67.75,Pix,Remarcado,Sim,,7
+1007,2025-01-13,2025-01-14,10:30,Cliente_044,Indicação,Parnamirim,Design com Linha,30,20,28.0,Cartão Crédito,Concluído,Não,5.0,1
+1008,2025-01-13,2025-01-14,10:00,Cliente_025,Indicação,Ilha do Leite,Micropigmentação,120,25,288.91,Cartão Crédito,Concluído,Não,5.0,1
+1009,2025-01-11,2025-01-15,14:00,Cliente_022,Instagram DM,Ilha do Leite,Design + Coloração,50,25,54.68,Pix,Concluído,Não,5.0,4
+1010,2025-01-12,2025-01-15,11:15,Cliente_116,Indicação,Aflitos,Design + Coloração,50,20,59.0,Pix,Concluído,Não,5.0,3
+1011,2025-01-15,2025-01-15,09:15,Cliente_085,WhatsApp,Parnamirim,Manutenção Micropigmentação,50,50,86.07,Pix,Concluído,Não,4.0,0
+1012,2025-01-14,2025-01-16,13:30,Cliente_022,Ligação,Aflitos,Design com Henna,40,30,,Dinheiro,Concluído,Não,5.0,2
+1013,2025-01-15,2025-01-18,15:45,Cliente_013,Ligação,Casa Forte,Micropigmentação,120,50,272.02,Pix,Concluído,Não,5.0,3
+1014,2025-01-17,2025-01-18,11:45,Cliente_061,WhatsApp,Parnamirim,Laminação de Sobrancelha,45,25,56.0,Cartão Crédito,Concluído,Não,5.0,1
+1015,2025-01-13,2025-01-20,11:00,Cliente_115,Instagram DM,Jaqueira,Laminação de Sobrancelha,45,30,62.41,Cartão Crédito,Concluído,Não,5.0,7
+1016,2025-01-16,2025-01-20,15:15,Cliente_002,Ligação,Jaqueira,Laminação de Sobrancelha,45,20,69.7,Dinheiro,Concluído,Não,5.0,4
+1017,2025-01-18,2025-01-22,11:15,Cliente_067,WhatsApp,Graças,Design com Henna,40,35,48.94,Pix,Cancelado pelo Cliente,Não,,4
+1018,2025-01-16,2025-01-23,17:15,Cliente_080,WhatsApp,Boa Viagem,Design + Coloração,50,45,58.35,Pix,Concluído,Não,5.0,7
+1019,2025-01-20,2025-01-23,14:45,Cliente_016,WhatsApp,Boa Vista,Design com Henna,40,25,41.87,Pix,Concluído,Não,5.0,3
+1020,2025-01-22,2025-01-24,11:15,Cliente_082,WhatsApp,Ilha do Leite,Design com Linha,30,50,,Pix,Concluído,Não,5.0,2
+1021,2025-01-23,2025-01-24,16:45,Cliente_019,Instagram DM,Boa Vista,Manutenção Micropigmentação,50,25,87.98,Cartão Crédito,Cancelado pelo Cliente,Não,,1
+1022,2025-01-23,2025-01-27,16:30,Cliente_059,WhatsApp,Ilha do Leite,Micropigmentação,120,25,285.3,Cartão Crédito,Concluído,Não,5.0,4
+1023,2025-01-25,2025-01-28,16:15,Cliente_115,WhatsApp,Graças,Design com Henna,40,30,36.0,Pix,Concluído,Não,5.0,3
+1024,2025-01-26,2025-01-28,11:00,Cliente_099,WhatsApp,Boa Viagem,Design com Henna,40,30,48.62,Dinheiro,Concluído,Não,5.0,2
+1025,2025-01-25,2025-01-29,14:00,Cliente_108,Indicação,Jaqueira,Design com Henna,40,30,50.38,Pix,Remarcado,Sim,,4
+1026,2025-02-01,2025-02-01,11:15,Cliente_006,WhatsApp,Várzea,Manutenção Micropigmentação,50,35,85.49,Cartão Crédito,Concluído,Não,5.0,0
+1027,2025-02-01,2025-02-03,09:15,Cliente_105,WhatsApp,Aflitos,Design com Linha,30,15,37.31,Pix,Concluído,Não,5.0,2
+1028,2025-01-29,2025-02-03,14:00,Cliente_113,WhatsApp,Espinheiro,Design + Coloração,50,15,58.19,Pix,Cancelado pelo Cliente,Não,,5
+1029,2025-02-05,2025-02-06,13:15,Cliente_119,WhatsApp,Madalena,Micropigmentação,120,20,271.64,Cartão Crédito,Concluído,Não,4.0,1
+1030,2025-02-08,2025-02-11,10:15,Cliente_086,WhatsApp,Madalena,Design com Henna,40,20,51.57,Pix,Cancelado pelo Cliente,Não,,3
+1031,2025-02-09,2025-02-12,15:30,Cliente_040,WhatsApp,Boa Vista,Design com Linha,30,25,35.88,Pix,Concluído,Não,5.0,3
+1032,2025-02-08,2025-02-13,10:45,Cliente_019,WhatsApp,Madalena,Manutenção Micropigmentação,50,15,93.83,Cartão Crédito,Concluído,Não,5.0,5
+1033,2025-02-11,2025-02-15,17:00,Cliente_048,Instagram DM,Graças,Design + Coloração,50,25,56.51,Cartão Crédito,Concluído,Não,5.0,4
+1034,2025-02-12,2025-02-17,11:30,Cliente_103,Instagram DM,Jaqueira,Design com Henna,40,25,43.34,Dinheiro,Concluído,Não,5.0,5
+1035,2025-02-13,2025-02-18,09:45,Cliente_005,WhatsApp,Parnamirim,Laminação de Sobrancelha,45,45,64.93,Pix,Concluído,Não,5.0,5
+1036,2025-02-16,2025-02-18,11:15,Cliente_089,WhatsApp,Várzea,Design com Henna,40,25,55.95,Cartão Débito,Concluído,Não,3.0,2
+1037,2025-02-16,2025-02-19,14:15,Cliente_038,WhatsApp,Várzea,Design + Coloração,50,35,66.15,Pix,Concluído,Não,5.0,3
+1038,2025-02-16,2025-02-19,10:00,Cliente_096,WhatsApp,Várzea,Design + Coloração,50,15,62.62,Cartão Crédito,Concluído,Não,5.0,3
+1039,2025-02-18,2025-02-19,08:15,Cliente_005,Instagram DM,Parnamirim,Design com Linha,30,40,31.76,Cartão Débito,Concluído,Não,5.0,1
+1040,2025-02-17,2025-02-20,16:00,Cliente_045,Instagram DM,Boa Vista,Micropigmentação,120,35,274.69,Cartão Crédito,Concluído,Não,4.0,3
+1041,2025-02-19,2025-02-22,13:15,Cliente_061,WhatsApp,Graças,Manutenção Micropigmentação,50,30,86.55,Dinheiro,Concluído,Não,5.0,3
+1042,2025-02-19,2025-02-22,17:45,Cliente_075,WhatsApp,Graças,Manutenção Micropigmentação,50,15,98.28,Cartão Crédito,Concluído,Não,4.0,3
+1043,2025-02-19,2025-02-24,18:00,Cliente_046,Instagram DM,Boa Vista,Design com Henna,40,30,41.28,Cartão Crédito,Remarcado,Sim,,5
+1044,2025-02-17,2025-02-24,08:00,Cliente_025,WhatsApp,Várzea,Design com Henna,40,20,47.79,Dinheiro,Concluído,Não,5.0,7
+1045,2025-02-25,2025-02-25,18:45,Cliente_089,WhatsApp,Tamarineira,Manutenção Micropigmentação,50,50,93.36,Pix,Cancelado pelo Cliente,Não,,0
+1046,2025-02-22,2025-02-26,10:00,Cliente_097,Indicação,Casa Forte,Design com Linha,30,40,39.86,Pix,Concluído,Não,5.0,4
+1047,2025-02-21,2025-02-26,10:15,Cliente_036,WhatsApp,Espinheiro,Design com Henna,40,50,43.59,Dinheiro,Concluído,Não,5.0,5
+1048,2025-02-26,2025-02-27,14:00,Cliente_114,WhatsApp,Madalena,Design + Coloração,50,15,56.13,Dinheiro,Concluído,Não,5.0,1
+1049,2025-02-25,2025-02-27,11:45,Cliente_027,WhatsApp,Casa Forte,Design + Coloração,50,35,63.73,Dinheiro,Concluído,Não,5.0,2
+1050,2025-02-26,2025-02-28,14:00,Cliente_054,Ligação,Várzea,Manutenção Micropigmentação,50,25,91.59,Pix,No-show,Não,,2
+1051,2025-02-26,2025-03-01,10:45,Cliente_061,WhatsApp,Casa Forte,Design com Henna,40,30,39.88,Cartão Crédito,Concluído,Não,4.0,3
+1052,2025-02-19,2025-03-01,13:15,Cliente_058,Indicação,Tamarineira,Design com Linha,30,20,40.61,Pix,Concluído,Não,5.0,10
+1053,2025-03-01,2025-03-04,09:30,Cliente_084,WhatsApp,Jaqueira,Design com Henna,40,45,41.61,Pix,Concluído,Não,5.0,3
+1054,2025-03-01,2025-03-05,16:45,Cliente_044,Instagram DM,Parnamirim,Micropigmentação,120,30,278.53,Pix,Cancelado pelo Cliente,Não,,4
+1055,2025-03-02,2025-03-07,15:15,Cliente_022,Instagram DM,Várzea,Design com Henna,40,25,52.02,Dinheiro,Concluído,Não,5.0,5
+1056,2025-03-05,2025-03-07,14:30,Cliente_059,Indicação,Jaqueira,Design com Henna,40,35,39.67,Pix,Concluído,Não,5.0,2
+1057,2025-03-08,2025-03-10,16:15,Cliente_019,WhatsApp,Várzea,Design com Linha,30,15,30.38,Pix,Concluído,Não,5.0,2
+1058,2025-03-05,2025-03-12,10:15,Cliente_090,WhatsApp,Parnamirim,Design com Henna,40,30,36.53,Dinheiro,Concluído,Não,5.0,7
+1059,2025-03-03,2025-03-13,16:00,Cliente_082,WhatsApp,Aflitos,Design com Linha,30,35,36.44,Pix,Concluído,Não,5.0,10
+1060,2025-03-10,2025-03-15,15:45,Cliente_051,WhatsApp,Aflitos,Design + Coloração,50,35,56.21,Cartão Crédito,Concluído,Não,5.0,5
+1061,2025-03-13,2025-03-17,10:00,Cliente_094,Indicação,Tamarineira,Design com Henna,40,15,43.82,Cartão Crédito,Concluído,Não,5.0,4
+1062,2025-03-16,2025-03-18,17:15,Cliente_090,Instagram DM,Ilha do Leite,Design com Linha,30,30,,Pix,Concluído,Não,5.0,2
+1063,2025-03-15,2025-03-19,08:00,Cliente_043,Instagram DM,Aflitos,Laminação de Sobrancelha,45,30,77.35,Pix,Cancelado pelo Cliente,Não,,4
+1064,2025-03-17,2025-03-19,16:30,Cliente_075,WhatsApp,Espinheiro,Design com Henna,40,30,41.37,Dinheiro,Concluído,Não,4.0,2
+1065,2025-03-19,2025-03-22,09:15,Cliente_030,WhatsApp,Casa Forte,Design + Coloração,50,40,52.19,Cartão Crédito,Concluído,Não,5.0,3
+1066,2025-03-17,2025-03-24,11:30,Cliente_015,WhatsApp,Jaqueira,Design com Henna,40,20,45.48,Cartão Crédito,Concluído,Não,5.0,7
+1067,2025-03-24,2025-03-25,09:30,Cliente_116,WhatsApp,GRAÇAS,Design com Henna,40,35,42.67,Cartão Crédito,Concluído,Não,5.0,1
+1068,2025-03-23,2025-03-26,17:45,Cliente_011,Instagram DM,Graças,Micropigmentação,120,30,279.03,Cartão Débito,Concluído,Não,5.0,3
+1069,2025-03-19,2025-03-26,11:00,Cliente_019,WhatsApp,Espinheiro,Laminação de Sobrancelha,45,30,64.2,Pix,Concluído,Não,5.0,7
+1070,2025-03-25,2025-03-27,15:45,Cliente_004,WhatsApp,Aflitos,Manutenção Micropigmentação,50,40,90.17,Pix,Concluído,Não,5.0,2
+1071,2025-03-24,2025-03-27,13:15,Cliente_091,Indicação,Graças,Design com Henna,40,35,53.09,Cartão Débito,Concluído,Não,5.0,3
+1072,2025-03-26,2025-03-29,18:45,Cliente_086,WhatsApp,Graças,Design com Henna,40,25,36.0,Cartão Débito,Cancelado pelo Cliente,Não,,3
+1073,2025-03-24,2025-03-31,14:45,Cliente_067,Indicação,Várzea,Manutenção Micropigmentação,50,25,91.73,Pix,Concluído,Não,3.0,7
+1074,2025-04-01,2025-04-01,08:45,Cliente_115,WhatsApp,Tamarineira,Design com Linha,30,20,48.03,Cartão Crédito,Concluído,Não,5.0,0
+1075,2025-03-31,2025-04-02,09:30,Cliente_028,WhatsApp,Espinheiro,Design com Henna,40,25,42.99,Pix,Concluído,Não,5.0,2
+1076,2025-03-30,2025-04-03,15:00,Cliente_080,WhatsApp,Tamarineira,Design + Coloração,50,25,61.66,Pix,Concluído,Não,5.0,4
+1077,2025-04-03,2025-04-04,11:30,Cliente_006,Instagram DM,Jaqueira,Design + Coloração,50,20,63.03,Pix,Concluído,Não,5.0,1
+1078,2025-04-01,2025-04-04,18:30,Cliente_048,Instagram DM,Boa Viagem,Design com Henna,40,35,42.56,Dinheiro,Concluído,Não,5.0,3
+1079,2025-04-01,2025-04-05,15:45,Cliente_036,Instagram DM,Várzea,Laminação de Sobrancelha,45,50,62.39,Pix,Concluído,Não,4.0,4
+1080,2025-04-06,2025-04-07,09:00,Cliente_051,WhatsApp,Parnamirim,Design com Linha,30,25,36.85,Pix,Concluído,Não,5.0,1
+1081,2025-04-04,2025-04-08,17:30,Cliente_027,WhatsApp,Aflitos,Design com Henna,40,40,40.82,Pix,Concluído,Não,5.0,4
+1082,2025-04-05,2025-04-09,10:30,Cliente_053,Indicação,Várzea,Laminação de Sobrancelha,45,25,68.94,Dinheiro,Remarcado,Sim,,4
+1083,2025-04-09,2025-04-09,15:00,Cliente_119,Instagram DM,Várzea,Design com Henna,40,35,44.43,Dinheiro,Concluído,Não,5.0,0
+1084,2025-04-08,2025-04-11,10:15,Cliente_084,WhatsApp,Casa Forte,Design + Coloração,50,25,69.01,Cartão Crédito,Concluído,Não,5.0,3
+1085,2025-04-06,2025-04-11,16:00,Cliente_069,Instagram DM,Casa Forte,Micropigmentação,120,35,277.3,Pix,Cancelado pelo Cliente,Não,,5
+1086,2025-04-08,2025-04-12,16:30,Cliente_084,Indicação,Madalena,Micropigmentação,120,45,277.72,Pix,Concluído,Não,5.0,4
+1087,2025-04-09,2025-04-12,09:15,Cliente_019,Indicação,Boa Viagem,Design com Linha,30,15,36.69,Cartão Crédito,Concluído,Não,5.0,3
+1088,2025-04-07,2025-04-14,09:15,Cliente_005,Instagram DM,Madalena,Manutenção Micropigmentação,50,20,92.24,Pix,Concluído,Não,4.0,7
+1089,2025-04-14,2025-04-15,11:30,Cliente_074,WhatsApp,Aflitos,Micropigmentação,120,30,273.85,Dinheiro,Concluído,Não,5.0,1
+1090,2025-04-11,2025-04-16,09:15,Cliente_005,Ligação,Aflitos,Design com Henna,40,25,42.64,Cartão Crédito,Concluído,Não,5.0,5
+1091,2025-04-12,2025-04-17,09:45,Cliente_067,WhatsApp,Várzea,Design + Coloração,50,30,62.61,Pix,Concluído,Não,5.0,5
+1092,2025-04-17,2025-04-17,10:30,Cliente_029,WhatsApp,Jaqueira,Manutenção Micropigmentação,50,25,85.82,Cartão Crédito,No-show,Não,,0
+1093,2025-04-16,2025-04-18,11:30,Cliente_006,WhatsApp,Casa Forte,Design com Henna,40,35,46.52,Cartão Crédito,Concluído,Não,5.0,2
+1094,2025-04-18,2025-04-21,18:15,Cliente_039,Indicação,Boa Viagem,Design com Linha,30,30,37.08,Cartão Crédito,Remarcado,Sim,,3
+1095,2025-04-18,2025-04-21,14:00,Cliente_085,Indicação,Aflitos,Design com Henna,40,40,42.91,Cartão Débito,Concluído,Não,5.0,3
+1096,2025-04-16,2025-04-21,08:00,Cliente_071,Instagram DM,Madalena,Design com Henna,40,40,43.59,Pix,Concluído,Não,5.0,5
+1097,2025-04-21,2025-04-22,13:00,Cliente_068,WhatsApp,Ilha do Leite,Design com Henna,40,25,43.16,Pix,Concluído,Não,5.0,1
+1098,2025-04-21,2025-04-22,17:00,Cliente_028,WhatsApp,Madalena,Laminação de Sobrancelha,45,25,71.44,Cartão Crédito,Concluído,Não,5.0,1
+1099,2025-04-15,2025-04-22,11:15,Cliente_004,WhatsApp,Boa Vista,Design com Linha,30,35,32.2,Pix,Concluído,Não,4.0,7
+1100,2025-04-20,2025-04-23,13:30,Cliente_025,Ligação,Casa Forte,Design com Henna,40,30,43.66,Pix,Concluído,Não,5.0,3
+1101,2025-04-24,2025-04-24,15:45,Cliente_064,WhatsApp,Casa Forte,Design + Coloração,50,25,66.17,Pix,Concluído,Não,5.0,0
+1102,2025-04-26,2025-04-26,10:30,Cliente_052,WhatsApp,Boa Viagem,Design com Henna,40,30,49.93,Pix,Concluído,Não,4.0,0
+1103,2025-04-25,2025-04-26,09:45,Cliente_095,Instagram DM,Várzea,Manutenção Micropigmentação,50,15,89.21,Dinheiro,Concluído,Não,5.0,1
+1104,2025-04-23,2025-04-26,09:15,Cliente_071,Indicação,Madalena,Design com Henna,40,30,44.12,Pix,Concluído,Não,4.0,3
+1105,2025-04-24,2025-04-28,16:15,Cliente_005,WhatsApp,Boa Viagem,Manutenção Micropigmentação,50,35,82.7,Cartão Crédito,Cancelado pelo Cliente,Não,,4
+1106,2025-04-21,2025-04-28,13:15,Cliente_016,Instagram DM,Casa Forte,Design com Linha,30,25,39.49,Cartão Débito,Concluído,Não,5.0,7
+1107,2025-04-24,2025-04-29,15:00,Cliente_016,WhatsApp,Madalena,Design com Henna,40,50,38.59,Cartão Crédito,Concluído,Não,5.0,5
+1108,2025-04-30,2025-04-30,17:15,Cliente_088,Instagram DM,Graças,Design com Henna,40,50,50.77,Pix,Concluído,Não,5.0,0
+1109,2025-04-29,2025-04-30,13:30,Cliente_118,WhatsApp,Madalena,Design com Henna,40,25,51.07,Cartão Crédito,Cancelado pelo Cliente,Não,,1
+1110,2025-04-28,2025-05-02,16:15,Cliente_089,Instagram DM,Várzea,Manutenção Micropigmentação,50,45,89.39,Pix,Remarcado,Sim,,4
+1111,2025-05-02,2025-05-03,13:45,Cliente_015,Ligação,Madalena,Manutenção Micropigmentação,50,25,91.52,Cartão Crédito,Concluído,Não,5.0,1
+1112,2025-05-02,2025-05-05,18:15,Cliente_012,WhatsApp,Várzea,Design com Henna,40,40,43.73,Pix,Cancelado pelo Cliente,Não,,3
+1113,2025-05-05,2025-05-07,14:30,Cliente_013,WhatsApp,Madalena,Manutenção Micropigmentação,50,30,86.59,Cartão Crédito,Concluído,Não,5.0,2
+1114,2025-05-04,2025-05-07,14:30,Cliente_045,Instagram DM,BOA VIAGEM,Design com Henna,40,30,56.94,Pix,Concluído,Não,5.0,3
+1115,2025-05-01,2025-05-08,16:00,Cliente_028,WhatsApp,Boa Viagem,Design com Linha,30,20,43.61,Cartão Débito,Concluído,Não,5.0,7
+1116,2025-04-25,2025-05-09,11:15,Cliente_022,WhatsApp,Boa Viagem,Micropigmentação,120,30,280.1,Pix,Concluído,Não,5.0,14
+1117,2025-05-12,2025-05-12,14:45,Cliente_065,Instagram DM,Várzea,Design com Henna,40,30,41.32,Cartão Crédito,Cancelado pelo Cliente,Não,,0
+1118,2025-05-08,2025-05-13,14:45,Cliente_019,WhatsApp,Espinheiro,Design com Henna,40,30,50.4,Pix,Concluído,Não,5.0,5
+1119,2025-05-10,2025-05-13,11:45,Cliente_012,Instagram DM,casa forte,Design + Coloração,50,35,56.35,Pix,Remarcado,Sim,,3
+1120,2025-05-09,2025-05-14,11:45,Cliente_114,Instagram DM,Ilha do Leite,Design + Coloração,50,20,62.71,Pix,Concluído,Não,5.0,5
+1121,2025-05-12,2025-05-15,16:45,Cliente_074,WhatsApp,Várzea,Manutenção Micropigmentação,50,40,94.23,Pix,Concluído,Não,4.0,3
+1122,2025-05-14,2025-05-16,11:30,Cliente_011,WhatsApp,Várzea,Manutenção Micropigmentação,50,50,79.8,Pix,Cancelado pelo Cliente,Não,,2
+1123,2025-05-09,2025-05-16,11:15,Cliente_059,Instagram DM,Jaqueira,Design com Henna,40,15,41.93,Pix,Concluído,Não,5.0,7
+1124,2025-05-09,2025-05-19,14:30,Cliente_011,Instagram DM,Espinheiro,Laminação de Sobrancelha,45,30,65.93,Dinheiro,Concluído,Não,5.0,10
+1125,2025-05-16,2025-05-19,17:15,Cliente_034,WhatsApp,Espinheiro,Design com Linha,30,30,37.46,Pix,No-show,Não,,3
+1126,2025-05-19,2025-05-20,16:30,Cliente_004,Instagram DM,Aflitos,Design com Henna,40,35,,Cartão Crédito,Cancelado pelo Cliente,Não,,1
+1127,2025-05-19,2025-05-21,18:15,Cliente_084,Instagram DM,Boa Viagem,Design + Coloração,50,25,64.18,Pix,Concluído,Não,5.0,2
+1128,2025-05-18,2025-05-22,11:00,Cliente_041,WhatsApp,Boa Viagem,Micropigmentação,120,35,280.49,Pix,Concluído,Não,5.0,4
+1129,2025-05-21,2025-05-23,14:30,Cliente_058,Ligação,Ilha do Leite,Design com Henna,40,25,53.18,Pix,Remarcado,Sim,,2
+1130,2025-05-10,2025-05-24,11:15,Cliente_014,Ligação,Aflitos,Manutenção Micropigmentação,50,40,93.65,Pix,Concluído,Não,5.0,14
+1131,2025-05-23,2025-05-26,10:00,Cliente_037,Instagram DM,Boa Viagem,Design com Henna,40,15,46.7,Pix,Concluído,Não,5.0,3
+1132,2025-05-23,2025-05-26,13:45,Cliente_016,Instagram DM,Ilha do Leite,Design com Henna,40,50,42.6,Pix,Concluído,Não,5.0,3
+1133,2025-05-22,2025-05-27,13:30,Cliente_076,WhatsApp,Várzea,Micropigmentação,120,20,286.89,Cartão Débito,Concluído,Não,4.0,5
+1134,2025-05-23,2025-05-28,16:15,Cliente_116,WhatsApp,Boa Vista,Design com Henna,40,15,48.69,Dinheiro,Concluído,Não,5.0,5
+1135,2025-05-25,2025-05-28,08:30,Cliente_088,WhatsApp,Jaqueira,Design com Henna,40,35,50.48,Pix,Concluído,Não,5.0,3
+1136,2025-05-27,2025-05-29,17:45,Cliente_028,WhatsApp,Boa Viagem,Design com Henna,40,20,42.21,Cartão Crédito,Concluído,Não,5.0,2
+1137,2025-05-27,2025-05-29,17:15,Cliente_084,Instagram DM,Graças,Design com Henna,40,20,41.59,Pix,Concluído,Não,5.0,2
+1138,2025-05-29,2025-05-31,09:45,Cliente_012,Instagram DM,Madalena,Design com Henna,40,25,44.35,Pix,Concluído,Não,5.0,2
+1139,2025-05-31,2025-06-02,13:30,Cliente_022,WhatsApp,Boa Viagem,Design com Henna,40,35,40.11,Cartão Crédito,Concluído,Não,5.0,2
+1140,2025-05-31,2025-06-03,16:30,Cliente_106,WhatsApp,Tamarineira,Design com Linha,30,25,38.89,Dinheiro,Concluído,Não,5.0,3
+1141,2025-05-30,2025-06-03,17:30,Cliente_011,Indicação,Várzea,Design + Coloração,50,25,54.35,Pix,Concluído,Não,5.0,4
+1142,2025-05-31,2025-06-04,14:00,Cliente_048,Instagram DM,Espinheiro,Micropigmentação,120,20,271.95,Pix,Concluído,Não,5.0,4
+1143,2025-06-04,2025-06-05,16:15,Cliente_067,Instagram DM,Madalena,Design com Henna,40,45,48.55,Dinheiro,Concluído,Não,5.0,1
+1144,2025-06-04,2025-06-06,11:15,Cliente_062,WhatsApp,Tamarineira,Design + Coloração,50,25,60.05,Pix,Concluído,Não,5.0,2
+1145,2025-06-03,2025-06-06,16:30,Cliente_025,Instagram DM,Boa Viagem,Laminação de Sobrancelha,45,25,73.46,Pix,Concluído,Não,5.0,3
+1146,2025-06-05,2025-06-09,14:00,Cliente_060,Indicação,Aflitos,Design + Coloração,50,40,60.43,Cartão Crédito,Concluído,Não,5.0,4
+1147,2025-05-31,2025-06-10,16:30,Cliente_068,WhatsApp,Parnamirim,Laminação de Sobrancelha,45,30,75.83,Pix,Concluído,Não,5.0,10
+1148,2025-06-08,2025-06-12,09:15,Cliente_088,Instagram DM,Várzea,Micropigmentação,120,30,277.26,Dinheiro,Remarcado,Sim,,4
+1149,2025-06-10,2025-06-12,17:00,Cliente_071,WhatsApp,Espinheiro,Laminação de Sobrancelha,45,20,65.83,Pix,Concluído,Não,5.0,2
+1150,2025-06-08,2025-06-13,18:30,Cliente_019,WhatsApp,Casa Forte,Laminação de Sobrancelha,45,40,61.35,Cartão Crédito,Concluído,Não,4.0,5
+1151,2025-06-12,2025-06-14,11:15,Cliente_048,Instagram DM,Casa Forte,Design com Linha,30,20,36.61,Pix,Concluído,Não,5.0,2
+1152,2025-06-13,2025-06-14,10:00,Cliente_084,Instagram DM,Aflitos,Laminação de Sobrancelha,45,30,71.47,Pix,Concluído,Não,5.0,1
+1153,2025-06-12,2025-06-16,09:00,Cliente_095,Indicação,Aflitos,Design + Coloração,50,30,64.21,Pix,Concluído,Não,5.0,4
+1154,2025-06-15,2025-06-17,16:30,Cliente_028,WhatsApp,Madalena,Manutenção Micropigmentação,50,30,,Pix,Concluído,Não,5.0,2
+1155,2025-06-16,2025-06-18,13:15,Cliente_047,WhatsApp,Ilha do Leite,Design com Henna,40,30,40.68,Pix,Concluído,Não,5.0,2
+1156,2025-06-13,2025-06-18,13:15,Cliente_006,WhatsApp,Casa Forte,Design com Henna,40,15,45.61,Cartão Débito,Remarcado,Sim,,5
+1157,2025-06-08,2025-06-18,13:45,Cliente_043,Instagram DM,Ilha do Leite,Design com Henna,40,25,42.41,Pix,Concluído,Não,5.0,10
+1158,2025-06-19,2025-06-21,10:45,Cliente_002,WhatsApp,Tamarineira,Design + Coloração,50,40,54.37,Pix,No-show,Não,,2
+1159,2025-06-14,2025-06-21,10:30,Cliente_034,WhatsApp,Graças,Design + Coloração,50,35,55.17,Dinheiro,Concluído,Não,5.0,7
+1160,2025-06-21,2025-06-23,08:15,Cliente_116,WhatsApp,Jaqueira,Design com Henna,40,30,41.24,Pix,Concluído,Não,5.0,2
+1161,2025-06-22,2025-06-24,18:45,Cliente_085,WhatsApp,BOA VIAGEM,Laminação de Sobrancelha,45,50,71.03,Dinheiro,Cancelado pelo Cliente,Não,,2
+1162,2025-06-15,2025-06-25,14:15,Cliente_048,WhatsApp,Jaqueira,Design com Henna,40,15,39.02,Pix,Remarcado,Sim,,10
+1163,2025-06-21,2025-06-25,14:00,Cliente_079,Instagram DM,Várzea,Micropigmentação,120,40,279.06,Cartão Débito,Concluído,Não,5.0,4
+1164,2025-06-26,2025-06-26,16:15,Cliente_034,Indicação,Ilha do Leite,Design + Coloração,50,25,59.79,Cartão Débito,Concluído,Não,5.0,0
+1165,2025-06-24,2025-06-27,11:00,Cliente_019,Ligação,Casa Forte,Design com Henna,40,15,47.47,Dinheiro,Concluído,Não,5.0,3
+1166,2025-06-26,2025-06-27,08:15,Cliente_087,Ligação,Boa Viagem,Design + Coloração,50,30,54.27,Cartão Crédito,Remarcado,Sim,,1
+1167,2025-06-27,2025-06-28,18:30,Cliente_055,WhatsApp,Ilha do Leite,Design com Linha,30,40,40.09,Dinheiro,Concluído,Não,4.0,1
+1168,2025-06-30,2025-06-30,14:45,Cliente_085,Instagram DM,Casa Forte,Laminação de Sobrancelha,45,30,78.46,Pix,Cancelado pelo Cliente,Não,,0
+1169,2025-06-29,2025-07-02,09:00,Cliente_011,Indicação,Parnamirim,Design com Henna,40,20,46.41,Cartão Crédito,Concluído,Não,4.0,3
+1170,2025-06-30,2025-07-03,14:00,Cliente_050,Indicação,Ilha do Leite,Design com Linha,30,20,30.11,Pix,Concluído,Não,5.0,3
+1171,2025-06-23,2025-07-03,17:15,Cliente_049,Ligação,Ilha do Leite,Design com Henna,40,20,,Cartão Débito,Concluído,Não,3.0,10
+1172,2025-06-30,2025-07-03,11:30,Cliente_064,Indicação,Parnamirim,Manutenção Micropigmentação,50,30,86.13,Pix,Concluído,Não,5.0,3
+1173,2025-06-29,2025-07-04,11:45,Cliente_034,Instagram DM,Boa Viagem,Design com Henna,40,35,40.92,Pix,Concluído,Não,5.0,5
+1174,2025-07-03,2025-07-07,09:00,Cliente_089,WhatsApp,Casa Forte,Design com Linha,30,20,28.0,Dinheiro,Concluído,Não,5.0,4
+1175,2025-07-05,2025-07-08,11:00,Cliente_119,Instagram DM,Ilha do Leite,Design com Henna,40,30,36.0,Pix,Concluído,Não,4.0,3
+1176,2025-07-03,2025-07-08,17:45,Cliente_105,Ligação,Jaqueira,Laminação de Sobrancelha,45,20,71.74,Pix,Concluído,Não,5.0,5
+1177,2025-07-08,2025-07-10,16:00,Cliente_085,WhatsApp,Madalena,Manutenção Micropigmentação,50,30,87.05,Cartão Crédito,Concluído,Não,5.0,2
+1178,2025-07-07,2025-07-10,09:15,Cliente_068,WhatsApp,Madalena,Manutenção Micropigmentação,50,40,,Cartão Débito,Concluído,Não,5.0,3
+1179,2025-07-09,2025-07-12,17:15,Cliente_087,WhatsApp,Jaqueira,Manutenção Micropigmentação,50,20,88.96,Cartão Crédito,Concluído,Não,5.0,3
+1180,2025-07-09,2025-07-12,11:45,Cliente_089,WhatsApp,Espinheiro,Design com Henna,40,30,44.37,Dinheiro,Concluído,Não,5.0,3
+1181,2025-07-10,2025-07-12,10:45,Cliente_084,Indicação,Parnamirim,Design com Henna,40,25,50.08,Pix,Concluído,Não,5.0,2
+1182,2025-07-12,2025-07-14,09:45,Cliente_058,WhatsApp,Casa Forte,Micropigmentação,120,50,283.07,Pix,Remarcado,Sim,,2
+1183,2025-07-11,2025-07-16,13:30,Cliente_012,WhatsApp,Ilha do Leite,Manutenção Micropigmentação,50,30,90.88,Cartão Crédito,No-show,Não,,5
+1184,2025-07-13,2025-07-16,13:15,Cliente_067,Indicação,Boa Viagem,Design com Henna,40,15,44.36,Dinheiro,Concluído,Não,5.0,3
+1185,2025-07-16,2025-07-17,14:15,Cliente_005,Indicação,Casa Forte,Design com Linha,30,25,35.38,Pix,Concluído,Não,5.0,1
+1186,2025-07-17,2025-07-18,18:30,Cliente_009,WhatsApp,Tamarineira,Design + Coloração,50,20,59.3,Dinheiro,Concluído,Não,5.0,1
+1187,2025-07-17,2025-07-18,16:30,Cliente_048,WhatsApp,Ilha do Leite,Design com Henna,40,30,38.36,Dinheiro,Concluído,Não,5.0,1
+1188,2025-07-18,2025-07-19,14:15,Cliente_071,WhatsApp,Boa Vista,Design com Henna,40,25,44.41,Pix,Concluído,Não,4.0,1
+1189,2025-07-27,2025-07-28,17:45,Cliente_048,WhatsApp,Boa Viagem,Design com Henna,40,20,47.06,Pix,Concluído,Não,5.0,1
+1190,2025-07-25,2025-07-28,11:45,Cliente_060,Ligação,Boa Viagem,Design com Henna,40,20,46.35,Pix,Concluído,Não,5.0,3
+1191,2025-07-25,2025-07-30,11:00,Cliente_060,Instagram DM,Madalena,Design com Henna,40,40,44.97,Pix,Concluído,Não,5.0,5
+1192,2025-07-30,2025-08-01,11:15,Cliente_088,Instagram DM,Jaqueira,Design + Coloração,50,35,55.69,Cartão Crédito,No-show,Não,,2
+1193,2025-08-01,2025-08-02,10:45,Cliente_085,WhatsApp,Ilha do Leite,Micropigmentação,120,30,281.52,Pix,Concluído,Não,5.0,1
+1194,2025-07-29,2025-08-02,13:30,Cliente_110,WhatsApp,Madalena,Design com Henna,40,50,41.74,Cartão Crédito,Concluído,Não,4.0,4
+1195,2025-08-04,2025-08-04,17:45,Cliente_090,WhatsApp,Parnamirim,Design com Henna,40,20,52.61,Pix,Concluído,Não,5.0,0
+1196,2025-08-01,2025-08-04,11:00,Cliente_067,WhatsApp,Parnamirim,Manutenção Micropigmentação,50,30,90.9,Pix,Concluído,Não,5.0,3
+1197,2025-08-01,2025-08-05,18:15,Cliente_075,WhatsApp,Várzea,Design com Linha,30,15,34.23,Dinheiro,Cancelado pelo Cliente,Não,,4
+1198,2025-08-05,2025-08-07,09:00,Cliente_037,WhatsApp,Madalena,Design com Henna,40,15,48.41,Pix,Cancelado pelo Cliente,Não,,2
+1199,2025-08-06,2025-08-07,15:00,Cliente_036,WhatsApp,Parnamirim,Design com Henna,40,30,46.03,Cartão Crédito,Concluído,Não,5.0,1
+1200,2025-08-06,2025-08-07,13:45,Cliente_037,Instagram DM,Madalena,Design com Henna,40,40,37.11,Pix,Concluído,Não,5.0,1
+1201,2025-07-30,2025-08-09,09:45,Cliente_037,Indicação,Casa Forte,Design + Coloração,50,40,55.77,Cartão Débito,Concluído,Não,4.0,10
+1202,2025-08-06,2025-08-11,16:45,Cliente_022,WhatsApp,Madalena,Manutenção Micropigmentação,50,25,90.38,Pix,Concluído,Não,5.0,5
+1203,2025-08-09,2025-08-12,14:15,Cliente_031,WhatsApp,Espinheiro,Design com Henna,40,25,47.54,Dinheiro,Concluído,Não,4.0,3
+1204,2025-08-07,2025-08-12,11:00,Cliente_110,WhatsApp,Casa Forte,Design + Coloração,50,35,65.79,Dinheiro,Concluído,Não,5.0,5
+1205,2025-08-13,2025-08-13,10:30,Cliente_005,Instagram DM,Graças,Manutenção Micropigmentação,50,25,89.63,Pix,Concluído,Não,5.0,0
+1206,2025-08-11,2025-08-13,08:15,Cliente_019,WhatsApp,Tamarineira,Manutenção Micropigmentação,50,20,86.95,Cartão Crédito,Concluído,Não,5.0,2
+1207,2025-08-11,2025-08-14,08:30,Cliente_049,WhatsApp,Boa Vista,Design com Henna,40,30,50.13,Pix,Concluído,Não,4.0,3
+1208,2025-08-11,2025-08-15,09:30,Cliente_088,WhatsApp,Casa Forte,Design com Henna,40,20,44.98,Cartão Débito,Concluído,Não,5.0,4
+1209,2025-08-11,2025-08-16,10:45,Cliente_043,WhatsApp,Espinheiro,Design + Coloração,50,15,57.59,Cartão Crédito,Cancelado pelo Cliente,Não,,5
+1210,2025-08-11,2025-08-16,16:45,Cliente_048,WhatsApp,Parnamirim,Design com Henna,40,20,38.89,Pix,Remarcado,Sim,,5
+1211,2025-08-16,2025-08-18,09:15,Cliente_061,Instagram DM,Boa Viagem,Micropigmentação,120,35,273.69,Pix,Concluído,Não,5.0,2
+1212,2025-08-16,2025-08-18,08:45,Cliente_053,Indicação,Boa Viagem,Design com Henna,40,30,52.96,Pix,Remarcado,Sim,,2
+1213,2025-08-17,2025-08-19,17:45,Cliente_011,WhatsApp,Ilha do Leite,Design + Coloração,50,40,55.71,Pix,Concluído,Não,5.0,2
+1214,2025-08-12,2025-08-19,14:30,Cliente_061,WhatsApp,Aflitos,Design + Coloração,50,35,67.51,Pix,Concluído,Não,5.0,7
+1215,2025-08-13,2025-08-20,08:15,Cliente_074,WhatsApp,Jaqueira,Design com Henna,40,25,38.07,Cartão Crédito,Concluído,Não,5.0,7
+1216,2025-08-16,2025-08-20,08:30,Cliente_036,WhatsApp,Aflitos,Design com Henna,40,25,46.57,Pix,Cancelado pelo Cliente,Não,,4
+1217,2025-08-19,2025-08-22,09:30,Cliente_039,WhatsApp,Aflitos,Micropigmentação,120,30,283.45,Pix,Concluído,Não,5.0,3
+1218,2025-08-22,2025-08-23,18:30,Cliente_085,WhatsApp,Casa Forte,Design + Coloração,50,45,68.44,Pix,Concluído,Não,5.0,1
+1219,2025-08-21,2025-08-25,14:30,Cliente_084,Indicação,Boa Viagem,Design com Henna,40,30,42.34,Pix,Concluído,Não,5.0,4
+1220,2025-08-23,2025-08-26,10:45,Cliente_092,WhatsApp,Tamarineira,Design com Linha,30,50,42.2,Pix,Concluído,Não,5.0,3
+1221,2025-08-24,2025-08-26,11:15,Cliente_098,WhatsApp,Casa Forte,Design com Henna,40,25,39.55,Pix,Concluído,Não,5.0,2
+1222,2025-08-13,2025-08-27,14:00,Cliente_046,WhatsApp,Jaqueira,Laminação de Sobrancelha,45,20,72.93,Cartão Crédito,Concluído,Não,5.0,14
+1223,2025-08-26,2025-08-28,14:30,Cliente_025,WhatsApp,Jaqueira,Design com Linha,30,20,39.3,Cartão Débito,Concluído,Não,5.0,2
+1224,2025-08-28,2025-08-29,09:30,Cliente_036,WhatsApp,Madalena,Design com Linha,30,15,34.48,Dinheiro,Concluído,Não,5.0,1
+1225,2025-08-28,2025-08-30,15:45,Cliente_005,Indicação,Casa Forte,Laminação de Sobrancelha,45,35,81.7,Cartão Crédito,No-show,Não,,2
+1226,2025-08-27,2025-08-30,13:00,Cliente_083,WhatsApp,Aflitos,Design com Henna,40,25,42.0,Dinheiro,Cancelado pelo Cliente,Não,,3
+1227,2025-08-29,2025-09-02,16:45,Cliente_116,WhatsApp,Tamarineira,Design com Henna,40,40,40.25,Dinheiro,Concluído,Não,5.0,4
+1228,2025-09-01,2025-09-04,15:00,Cliente_010,WhatsApp,Madalena,Design com Henna,40,40,51.24,Cartão Débito,Concluído,Não,5.0,3
+1229,2025-09-02,2025-09-05,11:00,Cliente_091,WhatsApp,Madalena,Laminação de Sobrancelha,45,30,80.36,Pix,Concluído,Não,5.0,3
+1230,2025-09-03,2025-09-05,16:30,Cliente_021,WhatsApp,Boa Viagem,Manutenção Micropigmentação,50,35,93.54,Pix,Concluído,Não,5.0,2
+1231,2025-09-03,2025-09-06,16:15,Cliente_116,WhatsApp,Ilha do Leite,Manutenção Micropigmentação,50,50,87.32,Cartão Crédito,Concluído,Não,4.0,3
+1232,2025-09-04,2025-09-08,17:30,Cliente_084,WhatsApp,Espinheiro,Design + Coloração,50,30,63.17,Cartão Débito,Concluído,Não,5.0,4
+1233,2025-09-06,2025-09-08,13:30,Cliente_116,WhatsApp,Aflitos,Design com Linha,30,15,41.91,Pix,Concluído,Não,5.0,2
+1234,2025-09-02,2025-09-09,09:30,Cliente_115,Instagram DM,Espinheiro,Design + Coloração,50,30,63.64,Dinheiro,Concluído,Não,5.0,7
+1235,2025-09-09,2025-09-11,17:00,Cliente_002,WhatsApp,Aflitos,Design com Henna,40,40,49.74,Dinheiro,Concluído,Não,5.0,2
+1236,2025-09-04,2025-09-11,11:45,Cliente_025,Instagram DM,Ilha do Leite,Design + Coloração,50,35,69.07,Pix,Concluído,Não,5.0,7
+1237,2025-09-12,2025-09-13,13:15,Cliente_092,Instagram DM,Várzea,Design com Henna,40,25,48.63,Pix,Concluído,Não,5.0,1
+1238,2025-09-11,2025-09-13,10:00,Cliente_061,Instagram DM,Jaqueira,Micropigmentação,120,25,284.01,Cartão Crédito,Remarcado,Sim,,2
+1239,2025-09-09,2025-09-16,14:45,Cliente_098,Ligação,Boa Viagem,Design com Linha,30,40,32.98,Dinheiro,Concluído,Não,5.0,7
+1240,2025-09-11,2025-09-18,11:15,Cliente_094,WhatsApp,Parnamirim,Design com Linha,30,35,33.5,Pix,Concluído,Não,4.0,7
+1241,2025-09-12,2025-09-19,11:30,Cliente_022,Ligação,Ilha do Leite,Design com Henna,40,40,42.87,Dinheiro,Concluído,Não,5.0,7
+1242,2025-09-17,2025-09-19,10:00,Cliente_030,WhatsApp,Parnamirim,Design com Linha,30,15,44.51,Pix,Concluído,Não,5.0,2
+1243,2025-09-14,2025-09-19,13:15,Cliente_088,WhatsApp,Várzea,Design com Henna,40,20,46.6,Cartão Crédito,Concluído,Não,5.0,5
+1244,2025-09-17,2025-09-20,13:45,Cliente_025,WhatsApp,Graças,Design com Linha,30,30,34.92,Pix,Cancelado pelo Cliente,Não,,3
+1245,2025-09-18,2025-09-22,13:30,Cliente_012,Instagram DM,Aflitos,Design com Henna,40,35,47.98,Cartão Débito,Concluído,Não,5.0,4
+1246,2025-09-21,2025-09-23,09:30,Cliente_018,WhatsApp,Madalena,Design com Linha,30,15,35.56,Pix,Cancelado pelo Cliente,Não,,2
+1247,2025-09-18,2025-09-23,09:30,Cliente_012,Indicação,Madalena,Design com Henna,40,15,52.34,Dinheiro,Concluído,Não,4.0,5
+1248,2025-09-24,2025-09-25,15:15,Cliente_065,Instagram DM,Aflitos,Laminação de Sobrancelha,45,40,73.06,Dinheiro,Concluído,Não,5.0,1
+1249,2025-09-20,2025-09-25,15:45,Cliente_077,WhatsApp,Madalena,Design com Linha,30,25,42.05,Cartão Débito,Concluído,Não,5.0,5
+1250,2025-09-22,2025-09-26,15:45,Cliente_068,Ligação,Várzea,Laminação de Sobrancelha,45,15,69.42,Cartão Crédito,Concluído,Não,5.0,4
+1251,2025-09-21,2025-09-26,11:15,Cliente_108,WhatsApp,Casa Forte,Design com Henna,40,25,45.57,Pix,Concluído,Não,5.0,5
+1252,2025-09-26,2025-09-29,08:15,Cliente_028,Instagram DM,Ilha do Leite,Micropigmentação,120,30,274.12,Pix,Concluído,Não,5.0,3
+1253,2025-09-26,2025-09-30,17:15,Cliente_068,Instagram DM,Casa Forte,Design + Coloração,50,35,55.08,Pix,Concluído,Não,5.0,4
+1254,2025-09-26,2025-10-01,11:45,Cliente_083,WhatsApp,Várzea,Design com Henna,40,25,51.1,Pix,Concluído,Não,5.0,5
+1255,2025-09-30,2025-10-01,16:15,Cliente_043,Instagram DM,Várzea,Micropigmentação,120,20,275.9,Pix,Concluído,Não,5.0,1
+1256,2025-10-03,2025-10-03,14:30,Cliente_052,WhatsApp,Parnamirim,Design + Coloração,50,25,61.52,Cartão Crédito,Concluído,Não,5.0,0
+1257,2025-09-20,2025-10-04,10:45,Cliente_107,WhatsApp,Parnamirim,Design com Linha,30,40,44.4,Pix,Concluído,Não,5.0,14
+1258,2025-09-27,2025-10-04,09:15,Cliente_100,Ligação,Graças,Micropigmentação,120,35,276.65,Pix,Concluído,Não,5.0,7
+1259,2025-10-04,2025-10-06,11:00,Cliente_059,Instagram DM,Espinheiro,Design com Henna,40,15,50.48,Pix,Concluído,Não,5.0,2
+1260,2025-10-06,2025-10-06,13:30,Cliente_089,WhatsApp,Graças,Micropigmentação,120,30,274.43,Pix,Remarcado,Sim,,0
+1261,2025-10-06,2025-10-08,08:00,Cliente_059,WhatsApp,Várzea,Design + Coloração,50,30,64.52,Cartão Crédito,No-show,Não,,2
+1262,2025-10-01,2025-10-08,09:15,Cliente_107,WhatsApp,Tamarineira,Design com Henna,40,25,52.98,Pix,Concluído,Não,4.0,7
+1263,2025-10-07,2025-10-09,14:30,Cliente_067,Instagram DM,Tamarineira,Manutenção Micropigmentação,50,25,91.19,Cartão Crédito,Concluído,Não,5.0,2
+1264,2025-10-06,2025-10-10,11:15,Cliente_116,Instagram DM,Boa Vista,Design com Henna,40,15,39.2,Dinheiro,Concluído,Não,4.0,4
+1265,2025-09-30,2025-10-10,16:45,Cliente_028,WhatsApp,Boa Viagem,Manutenção Micropigmentação,50,20,87.1,Pix,Concluído,Não,5.0,10
+1266,2025-10-01,2025-10-11,14:45,Cliente_080,Instagram DM,Aflitos,Design com Henna,40,35,,Cartão Crédito,Concluído,Não,5.0,10
+1267,2025-10-07,2025-10-14,11:15,Cliente_092,Instagram DM,Jaqueira,Design com Henna,40,25,46.75,Pix,Concluído,Não,5.0,7
+1268,2025-10-10,2025-10-14,18:30,Cliente_010,Instagram DM,Aflitos,Design + Coloração,50,35,52.38,Pix,Concluído,Não,5.0,4
+1269,2025-10-10,2025-10-15,09:00,Cliente_024,WhatsApp,Tamarineira,Design com Henna,40,15,53.36,Pix,Cancelado pelo Cliente,Não,,5
+1270,2025-10-15,2025-10-15,10:30,Cliente_037,Indicação,Parnamirim,Design com Linha,30,30,28.0,Cartão Crédito,Remarcado,Sim,,0
